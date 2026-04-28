@@ -1,0 +1,13 @@
+ ___ _          __                            _     _ _     _   ____  ____  
+|_ _| |_ ___   / _|_ __ ___  _ __ ___     ___| |__ (_) | __| | |  _ \/ ___| 
+ | || __/ __| | |_| '__/ _ \| '_ ` _ \   / __| '_ \| | |/ _` | | |_) \___ \ 
+ | || |_\__ \ |  _| | | (_) | | | | | | | (__| | | | | | (_| | |  __/ ___) |
+|___|\__|___/ |_| |_|  \___/|_| |_| |_|  \___|_| |_|_|_|\__,_| |_|   |____/ 
+                                                                            
+./nl:hello
+./makefile:all: hello program
+./makefile:hello: hello.o
+./makefile:	gcc hello.o -o hello
+./makefile:hello.o: hello.c
+./makefile:	gcc -c hello.c
+./hello.c:// hello.c
